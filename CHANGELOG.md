@@ -1,3 +1,10 @@
+## [0.3.3](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.2...v0.3.3) (2026-05-12)
+
+
+### Bug Fixes
+
+* goreleaser ([b371d88](https://github.com/B-AJ-Amar/release-ci-test/commit/b371d88fcba3dd9c744748d4e29dfdd116ff6d16))
+
 ## [0.3.2](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.1...v0.3.2) (2026-05-12)
 
 
