@@ -3,7 +3,7 @@ name: release
 on:
   push:
     branches:
-      - main
+      - release
 
 permissions:
   contents: write
@@ -38,6 +38,7 @@ jobs:
         run: npx semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
 
       # 6. Run GoReleaser AFTER semantic-release
       - name: GoReleaser

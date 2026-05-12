@@ -11,5 +11,5 @@ release:
   github:
     owner: B-AJ-Amar
     name: release-ci-test
-  name_template: "v{{ .Version }}"
+  name_template: "{{ .ProjectName }} v{{ .Version }}"
 
