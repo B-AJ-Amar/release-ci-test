@@ -1,3 +1,10 @@
+## [0.6.1](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.6.0...v0.6.1) (2026-05-12)
+
+
+### Bug Fixes
+
+* release ([cb14b9d](https://github.com/B-AJ-Amar/release-ci-test/commit/cb14b9d60fcc91c2a321a842809697306ae9ec62))
+
 # [0.6.0](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.5.0...v0.6.0) (2026-05-12)
 
 
