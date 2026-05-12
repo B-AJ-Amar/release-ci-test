@@ -1,0 +1,23 @@
+project_name: myapp
+
+builds:
+  - main: ./cmd/myapp
+    binary: myapp
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - format: tar.gz
+
+checksum:
+  name_template: "checksums.txt"
+
+release:
+  github:
+    owner: YOUR_GITHUB_USER
+    name: YOUR_REPO_NAME
