@@ -1,3 +1,10 @@
+## [0.3.2](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.1...v0.3.2) (2026-05-12)
+
+
+### Bug Fixes
+
+* add issue perm ([4233e66](https://github.com/B-AJ-Amar/release-ci-test/commit/4233e66edfc660122bf76feccd8d39c543e81a51))
+
 ## [0.3.1](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.0...v0.3.1) (2026-05-12)
 
 
