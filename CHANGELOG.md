@@ -1,3 +1,15 @@
+# [0.5.0](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.4.0...v0.5.0) (2026-05-12)
+
+
+### Features
+
+* f1 ([a234f99](https://github.com/B-AJ-Amar/release-ci-test/commit/a234f997b1c5d00beb5ee68ee395df98bef92a3d))
+
+
+### Performance Improvements
+
+* p1 ([5a35be9](https://github.com/B-AJ-Amar/release-ci-test/commit/5a35be9c16fcbe601a6dd8faf37ba1e22584774e))
+
 # [0.4.0](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.7...v0.4.0) (2026-05-12)
 
 
