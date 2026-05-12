@@ -6,8 +6,9 @@ on:
       - main
 
 jobs:
-  semantic-release:
+  release:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -15,10 +16,7 @@ jobs:
         with:
           node-version: 20
 
-      - run: corepack enable
-      - run: corepack prepare pnpm@latest --activate
-
-      - run: pnpm install
+      - run: npm install
 
       - run: npx semantic-release
         env:
