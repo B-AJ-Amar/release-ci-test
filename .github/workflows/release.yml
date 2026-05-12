@@ -3,7 +3,7 @@ name: release
 on:
   push:
     branches:
-      - release
+      - main
 
 permissions:
   contents: write
@@ -39,6 +39,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Sync repository state
+        run: |
+          git fetch --tags origin
+          git pull origin main
 
       # 6. Run GoReleaser AFTER semantic-release
       - name: GoReleaser
