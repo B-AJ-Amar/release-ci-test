@@ -12,6 +12,4 @@ release:
     owner: B-AJ-Amar
     name: release-ci-test
   name_template: "{{ .ProjectName }} v{{ .Version }}"
-  footer: |
-    {{ .Changelog }}
 
