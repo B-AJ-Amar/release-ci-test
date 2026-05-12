@@ -1,3 +1,10 @@
+## [0.3.1](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.0...v0.3.1) (2026-05-12)
+
+
+### Bug Fixes
+
+* fix release ci ([bb484c3](https://github.com/B-AJ-Amar/release-ci-test/commit/bb484c3d383fa379a5162a62c69c2db8d3a6f158))
+
 # [0.3.0](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.2.0...v0.3.0) (2026-05-12)
 
 
