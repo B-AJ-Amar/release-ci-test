@@ -1,3 +1,10 @@
+## [0.3.5](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.4...v0.3.5) (2026-05-12)
+
+
+### Bug Fixes
+
+* release pipline ([cc83895](https://github.com/B-AJ-Amar/release-ci-test/commit/cc838954d9052bb6a79136ddb1a7a5c7b8f9f0e8))
+
 ## [0.3.4](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.3...v0.3.4) (2026-05-12)
 
 
