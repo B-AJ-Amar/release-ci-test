@@ -1,3 +1,10 @@
+## [0.3.4](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.3...v0.3.4) (2026-05-12)
+
+
+### Performance Improvements
+
+* tes0 ([a892566](https://github.com/B-AJ-Amar/release-ci-test/commit/a89256619e2c7a2502c5f7eb8f1ddc6d4e932e86))
+
 ## [0.3.3](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.2...v0.3.3) (2026-05-12)
 
 
