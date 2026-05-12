@@ -1,3 +1,10 @@
+# [0.4.0](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.7...v0.4.0) (2026-05-12)
+
+
+### Features
+
+* add un2354 ([6e4c218](https://github.com/B-AJ-Amar/release-ci-test/commit/6e4c21802a69accd0cb06917942d8d4afd024d88))
+
 ## [0.3.6](https://github.com/B-AJ-Amar/release-ci-test/compare/v0.3.5...v0.3.6) (2026-05-12)
 
 
