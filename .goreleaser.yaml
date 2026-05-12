@@ -1,0 +1,17 @@
+version: 2
+
+builds:
+  - main: ./cmd/myapp
+    goos:
+      - linux
+      - windows
+      - darwin
+
+release:
+  github:
+    owner: B-AJ-Amar
+    name: release-ci-test
+  name_template: "{{ .ProjectName }} v{{ .Version }}"
+  footer: |
+    {{ .Changelog }}
+
